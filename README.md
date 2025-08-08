@@ -1,2 +1,2 @@
-# ubunt-server
+# ubuntu-server
 Gestion-software/redes/openssh/FTP
